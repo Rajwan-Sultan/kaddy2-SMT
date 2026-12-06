@@ -47,5 +47,7 @@ Thumbs.db
 
 # Docker
 docker-compose.override.yml
-config.bat
 node_modules
+
+# env files (secrets - never commit)
+.env*
