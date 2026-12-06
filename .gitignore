@@ -1,4 +1,6 @@
 venv
 .venv
-config.bat
 node_modules
+
+# env files (secrets - never commit)
+.env*
