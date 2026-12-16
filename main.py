@@ -1,4 +1,3 @@
-import utils.session
 from fastapi import FastAPI
 from routers import audio_router, text_router
 from fastapi.middleware.cors import CORSMiddleware
