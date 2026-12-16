@@ -1,4 +1,3 @@
-import utils.session
 import asyncio
 import json
 import re
